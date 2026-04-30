@@ -1,0 +1,6 @@
+{
+  "name": "Road Runner: Truck Watcher",
+  "description": "A 2D car game where a guide warns you about oncoming trucks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
